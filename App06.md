@@ -43,7 +43,7 @@ The design must be an extension of this basic design.
 ![Basic Design](https://github.com/LukeLimkee0504/BlueJ-Apps/blob/master/images/Class%20Diagram%20App06.png)
 *The student should include a more detailed Class Diagram *
 ## Black Box Testing (40 marks for 20 Black Box Tests)
-*Each member of the team must product at least 10 Black Box tests and a minimum of 20 in total*
+*Each member of the team must produce at least 10 Black Box tests and a minimum of 20 in total*
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|    
 | 01 | North from outside| "go north" from outside| Enter Main hall| Enter Main hall | |    
@@ -56,16 +56,16 @@ The design must be an extension of this basic design.
 | 08 | Pickup in Study| "pickup" from Study| pickup stack of cash| pickup stack of cash| |    
 | 09 | Update Score | "pickup" from Study| Print "Your score is now 500"| Print "Your score is now 500"| |   
 | 10 | Invalid Direction | "go north" from Study | Print no exit message | Print no exit message| |    
-| 11 | South from Valley  | "Go South" from valley | Enter Slit |  | |    
-| 12 | West from Valley | "Go West" from valley | No exit message |  | |    
-| 13 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
-| 14 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
-| 15 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
-| 16 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
-| 17 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
-| 18 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
-| 19 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
-| 20 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
+| 11 | South from Study  | "go south" from Study| Enter Library| Enter Library | |    
+| 12 | East from Study| "go east" from Library| Enter Main hall | Enter Main hall | |    
+| 13 | East from Main hall | "go east" from Main hall| Enter Kitchen | Enter Kitchen | |    
+| 14 | Inspect Kitchen| "inspect" from Kitchen| Print inspection description | Print inspection description | |   
+| 15 | Pickup in Kitchen| "pickup" from Kitchen| pickup golden plate and 2 food| pickup golden plate and 2 food| |    
+| 16 | Eat | "eat"| gain 100 energy with 1 food remaining | gain 100 energy with 1 food remaining | |    
+| 17 | Use all food | "eat" | gain 100 energy with 0 food remaining | gain 100 energy with 0 food remaining | |   
+| 18 | Quit | "quit" from Kitchen| print goodbye message and end game| print goodbye message and end game | |    
+| 19 | Lose game| use all energy | print goodbye message and end game| print goodbye message and end game | |    
+| 20 | Win game | get 2000 score | print victory messege | print victory messege | |    
 ## Game Walkthroughs (Testing 40% of total)
 *To test the game each member of the team must produce one example walkthrough of playing the game such as the one shown below.
 These walkthroughs should include*
