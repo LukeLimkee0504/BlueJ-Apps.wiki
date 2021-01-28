@@ -46,26 +46,26 @@ The design must be an extension of this basic design.
 *Each member of the team must product at least 10 Black Box tests and a minimum of 20 in total*
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|    
-| 01 | South from Valley  | "Go South" from valley | Enter Slit |  | |    
+| 01 | North from outside| "Go North" from outside| Enter Main hall| Enter Main hall | |    
 | 02 | West from Valley | "Go West" from valley | No exit message |  | |    
 | 03 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
-| 03 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
-| 03 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
-| 03 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
-| 03 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
-| 03 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
-| 03 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
-| 03 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
-| 01 | South from Valley  | "Go South" from valley | Enter Slit |  | |    
-| 02 | West from Valley | "Go West" from valley | No exit message |  | |    
-| 03 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
-| 03 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
-| 03 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
-| 03 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
-| 03 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
-| 03 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
-| 03 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
-| 03 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
+| 04 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
+| 05 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
+| 06 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
+| 07 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
+| 08 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
+| 09 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
+| 10 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
+| 11 | South from Valley  | "Go South" from valley | Enter Slit |  | |    
+| 12 | West from Valley | "Go West" from valley | No exit message |  | |    
+| 13 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
+| 14 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
+| 15 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
+| 16 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
+| 17 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
+| 18 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
+| 19 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
+| 20 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
 ## Game Walkthroughs (Testing 40% of total)
 *To test the game each member of the team must produce one example walkthrough of playing the game such as the one shown below.
 These walkthroughs should include*
