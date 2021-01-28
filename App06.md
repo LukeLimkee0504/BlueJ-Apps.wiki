@@ -40,7 +40,7 @@ My game consists of 13 different rooms each with their own descriptions and item
 ### UML Class Diagram (20 marks for 10 classes)
 *The student should replace this class diagram with a class diagram of their completed game* 
 The design must be an extension of this basic design.   
-![Basic Design](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/App06-classes.jpg)
+![Basic Design](https://github.com/LukeLimkee0504/BlueJ-Apps/blob/master/images/Class%20Diagram%20App06.png)
 *The student should include a more detailed Class Diagram *
 ## Black Box Testing (40 marks for 20 Black Box Tests)
 *Each member of the team must product at least 10 Black Box tests and a minimum of 20 in total*
