@@ -48,14 +48,14 @@ The design must be an extension of this basic design.
 |:---:|-----|------|------|------|------|    
 | 01 | North from outside| "go north" from outside| Enter Main hall| Enter Main hall | |    
 | 02 | Inspect Main hall | "inspect" from Main hall| Print inspection description | Print inspection description | |    
-| 03 | pickup in Main hall | "pickup" from Main hall| pickup all items | pickup all items | |    
-| 04 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
-| 05 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
-| 06 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
-| 07 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
-| 08 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
-| 09 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
-| 10 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
+| 03 | Pickup in Main hall | "pickup" from Main hall| pickup book items | pickup book | |    
+| 04 | West from Main hall | "go west" from Main hall | Enter Library | Enter Library | |    
+| 05 | Pickup in Library | "pickup" from Library | pickup nothing | pickup nothing| |    
+| 06 | North from Library| "go north" from Library| Enter Study| Enter Study| |    
+| 07 | Inspect Study | "inspect" from Study| Print inspection description | Print inspection description | |   
+| 08 | Pickup in Study| "pickup" from Study| pickup stack of cash| pickup stack of cash| |    
+| 09 | Update Score | "pickup" from Study| Print "Your score is now 500"| Print "Your score is now 500"| |   
+| 10 | Invalid Direction | "go north" from Study | Print no exit message | Print no exit message| |    
 | 11 | South from Valley  | "Go South" from valley | Enter Slit |  | |    
 | 12 | West from Valley | "Go West" from valley | No exit message |  | |    
 | 13 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
