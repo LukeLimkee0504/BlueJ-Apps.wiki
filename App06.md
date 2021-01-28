@@ -79,6 +79,16 @@ These walkthroughs should include*
    
 ![Example Game](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/Zuul-01.jpg)
 ## Programming Issues (20 marks for 10 issues)
+1. A lot of the functionality of the game is handled in the game class, it would be better to offset some of the functionality into the other classes.
+2. currently all of the description for the rooms in stored within the room items, it would be better to but these in their own class
+3. the Parser is not case sensitive and which can lead to some confusion from the user.
+
 *Each member of the team must have posted at least 3 issues and a total of 10 issues*
 ## Application Evaluation (10 Marks for 5 improvements)
+
+1. Add a condition so that you can only enter the secret room if you have the key in your inventory.
+2. Introduce guards around the manor that will decrease your health when you run into them.
+3. Different food that gives different amounts of energy.
+4. Increasing difficulty levels.
+5. A map overview item in the main hall.
 *An evaluation with list of at least 5 ways the game can be improved or extended.*
